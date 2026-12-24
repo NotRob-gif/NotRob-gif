@@ -4,7 +4,7 @@ I'm a cybersecurity student at UTSA, working toward a career in governance, risk
 
 I'd especially like to work in security or GRC at a video game company. I've been taking games apart on my own time, from patching PS2 games to getting two-player driving working in Fallout: New Vegas split screen.
 
-I'm the Campus Liaison for UTSA's Online Cybersecurity Alliance (OCSA), and a member of Cyber Jedis and Cyber Warfare RIG.
+I'm the Campus Liaison for UTSA's Online Cybersecurity Alliance (OCSA) and a member of Cyber Jedis.
 
 ## Projects
 
@@ -19,10 +19,8 @@ I'm the Campus Liaison for UTSA's Online Cybersecurity Alliance (OCSA), and a me
 
 ## Tools I use and am learning
 
-C++, PowerShell, Git, Kali Linux, Ghidra, Wireshark
+C++, PowerShell, Git, Kali Linux, Ghidra, Wireshark, NIST SP 800-30, NIST CSF 2.0
 
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/jacob-borton-9930b4431/)
-
-> "It's not that I'm so smart, it's just that I stay with problems longer."
