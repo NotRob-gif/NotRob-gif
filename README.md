@@ -1,26 +1,32 @@
-# Hi, I'm Jacob
+# Jacob Borton
 
-I'm a cybersecurity student at UTSA, working toward a career in governance, risk, and compliance (GRC). I'm studying for CompTIA Security+ right now.
+**Cybersecurity BBA student at UTSA · USAA Ascent Scholar · Seeking a 2027 internship**
 
-I'd especially like to work in security or GRC at a video game company. I've been taking games apart on my own time, from patching PS2 games to getting two-player driving working in Fallout: New Vegas split screen.
+I’m interested in governance, risk and compliance (GRC), technology risk and game security. I like working through questions that affect players directly. How can a team tell if a game download has changed? Which controls should it put in place first?
 
-I'm the Campus Liaison for UTSA's Online Cybersecurity Alliance (OCSA) and a member of Cyber Jedis.
+[LinkedIn](https://www.linkedin.com/in/jacob-borton-9930b4431/) · [Read my one-page risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair/blob/main/docs/one-page-summary.md) · [Play SOC Shift](https://notrob-gif.github.io/soc-shift/)
 
-## Projects
+## Cybersecurity and risk management
 
-- **[ai-cyber-risk-vimms-lair](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair):** a GRC case study of the December 2026 Vimm's Lair attack, with 14 rated risks, 22 planned fixes and an incident response plan. Made with assistance from Claude.
-- **[soc-shift](https://github.com/NotRob-gif/soc-shift):** a browser game for practicing Security+ where you work a campus phishing incident. My design, built with AI tools. [Play it here](https://notrob-gif.github.io/soc-shift/).
-- **[sos-steganography](https://github.com/NotRob-gif/sos-steganography):** hides data in normal-looking text by swapping letters, then measures how easy it is to catch. C++20.
-- **[vimm-check](https://github.com/NotRob-gif/vimm-check):** a PowerShell script that checks a Windows PC for traces of the malware from the December 2026 Vimm's Lair hack.
-- **[ps2-patches](https://github.com/NotRob-gif/ps2-patches):** 60 FPS, widescreen, and control patches for PS2 games, made by reverse engineering each game's code.
-- **[fnv-split-screen-cars](https://github.com/NotRob-gif/fnv-split-screen-cars):** how I got two players driving the same car in Fallout: New Vegas split screen, with the scripts I wrote for it.
-- **[nvforever-fixes](https://github.com/NotRob-gif/nvforever-fixes):** fixes for modded Fallout: New Vegas on a fan-made engine, from enemies that can't be hit to radio stutter.
-- **[Basic RPG Character Builder](https://github.com/NotRob-gif/Basic-RPG-character-builder-):** a small C++ program I made while learning classes and input validation.
+| Project | What to look for |
+| --- | --- |
+| [Vimm’s Lair risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair) | An independent case study using public reporting. I worked with Claude to rate 14 risks, propose 22 controls and compare rules with machine learning on simulated data. |
+| [Vimm Check](https://github.com/NotRob-gif/vimm-check) | A PowerShell tool developed with Claude to look for known indicators on Windows. Tests used recreated traces. A clean result cannot rule out infection. |
+| [SOC Shift](https://github.com/NotRob-gif/soc-shift) | A browser RPG about investigating campus phishing. I designed the scenario and learning goals. Codex implemented the game. [Try the investigation](https://notrob-gif.github.io/soc-shift/). |
 
-## Tools I use and am learning
+## Game security and reverse engineering
 
-C++, PowerShell, Git, Kali Linux, Ghidra, Wireshark, NIST SP 800-30, NIST CSF 2.0
+- [PS2 patches](https://github.com/NotRob-gif/ps2-patches) — Ghidra and AI-assisted reverse engineering for frame rate, widescreen and controller changes.
+- [Fallout split-screen driving](https://github.com/NotRob-gif/fnv-split-screen-cars) — Scripts and notes on getting two players into the same vehicle.
+- [NVForever fixes](https://github.com/NotRob-gif/nvforever-fixes) — Troubleshooting hit detection and radio stutter in modded Fallout: New Vegas.
 
-## Contact
+## Research and software development
 
-[LinkedIn](https://www.linkedin.com/in/jacob-borton-9930b4431/)
+- [Seeded Orthographic Steganography](https://github.com/NotRob-gif/sos-steganography) — A C++20 study of text changes and message recovery across 500 experiments using 100 synthetic texts.
+- [RPG character builder](https://github.com/NotRob-gif/Basic-RPG-character-builder-) — An early C++ exercise in classes and input validation.
+
+## Tools and frameworks
+
+`C++` · `PowerShell` · `Ghidra` · `Wireshark` · `Kali Linux` · `Git` · `NIST CSF 2.0` · `NIST SP 800-30`
+
+I serve as Campus Liaison for UTSA’s Online Cybersecurity Alliance, participate in Cyber Jedis and am preparing for CompTIA Security+.
