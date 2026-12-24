@@ -1,0 +1,22 @@
+# Hi, I'm Jacob
+
+I'm a cybersecurity student at UTSA, working toward a career in governance, risk, and compliance (GRC). I'm studying for CompTIA Security+ right now.
+
+I'm the Campus Liaison for UTSA's Online Cybersecurity Alliance (OCSA), and a member of Cyber Jedis and Cyber Warfare RIG.
+
+## Projects
+
+- **[sos-steganography](https://github.com/NotRob-gif/sos-steganography):** hides data in normal-looking text by swapping letters, then measures how easy it is to catch. C++20.
+- **[vimm-check](https://github.com/NotRob-gif/vimm-check):** a PowerShell script that checks a Windows PC for traces of the malware from the December 2026 Vimm's Lair hack.
+- **[ps2-patches](https://github.com/NotRob-gif/ps2-patches):** 60 FPS, widescreen, and control patches for PS2 games, made by reverse engineering each game's code.
+- **[Basic RPG Character Builder](https://github.com/NotRob-gif/Basic-RPG-character-builder-):** a small C++ program I made while learning classes and input validation.
+
+## Tools I use and am learning
+
+C++, PowerShell, Git, Kali Linux, Ghidra, Wireshark
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jacob-borton-9930b4431/)
+
+> "It's not that I'm so smart, it's just that I stay with problems longer."
