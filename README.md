@@ -8,6 +8,8 @@ I'm the Campus Liaison for UTSA's Online Cybersecurity Alliance (OCSA), and a me
 
 ## Projects
 
+- **[ai-cyber-risk-vimms-lair](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair):** a GRC case study of the December 2026 Vimm's Lair attack, with 14 rated risks, 22 planned fixes and an incident response plan. Made with assistance from Claude.
+- **[soc-shift](https://github.com/NotRob-gif/soc-shift):** a browser game for practicing Security+ where you work a campus phishing incident. My design, built with AI tools. [Play it here](https://notrob-gif.github.io/soc-shift/).
 - **[sos-steganography](https://github.com/NotRob-gif/sos-steganography):** hides data in normal-looking text by swapping letters, then measures how easy it is to catch. C++20.
 - **[vimm-check](https://github.com/NotRob-gif/vimm-check):** a PowerShell script that checks a Windows PC for traces of the malware from the December 2026 Vimm's Lair hack.
 - **[ps2-patches](https://github.com/NotRob-gif/ps2-patches):** 60 FPS, widescreen, and control patches for PS2 games, made by reverse engineering each game's code.
