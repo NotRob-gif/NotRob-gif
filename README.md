@@ -2,6 +2,8 @@
 
 I'm a cybersecurity student at UTSA, working toward a career in governance, risk, and compliance (GRC). I'm studying for CompTIA Security+ right now.
 
+I'd especially like to work in security or GRC at a video game company. I've been taking games apart on my own time, from patching PS2 games to getting two-player driving working in Fallout: New Vegas split screen.
+
 I'm the Campus Liaison for UTSA's Online Cybersecurity Alliance (OCSA), and a member of Cyber Jedis and Cyber Warfare RIG.
 
 ## Projects
