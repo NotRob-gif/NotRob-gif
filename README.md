@@ -2,7 +2,7 @@
 
 **Cybersecurity BBA student at UTSA · USAA Ascent Scholar · Seeking a 2027 internship**
 
-UTSA cybersecurity student seeking a 2027 internship in GRC, technology risk or information security. Particularly interested in cybersecurity within the video game industry.
+UTSA cybersecurity student seeking a 2027 internship in GRC, technology risk, or information security, ideally in the video game industry.
 
 [LinkedIn](https://www.linkedin.com/in/jacob-borton-9930b4431/) · [Read my one-page risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair/blob/main/docs/one-page-summary.md) · [Play SOC Shift](https://notrob-gif.github.io/soc-shift/)
 
@@ -22,7 +22,7 @@ UTSA cybersecurity student seeking a 2027 internship in GRC, technology risk or 
 
 ## Research and software development
 
-- [Seeded Orthographic Steganography](https://github.com/NotRob-gif/sos-steganography): A C++20 study of text changes and message recovery across 500 experiments using 100 synthetic texts.
+- [Seeded Orthographic Steganography](https://github.com/NotRob-gif/sos-steganography): A C++ study of text changes and message recovery across 500 experiments using 100 synthetic texts.
 - [RPG character builder](https://github.com/NotRob-gif/Basic-RPG-character-builder-): An early C++ exercise in classes and input validation.
 
 ## Tools and frameworks
