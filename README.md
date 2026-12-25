@@ -2,7 +2,7 @@
 
 **Cybersecurity BBA student at UTSA · USAA Ascent Scholar · Seeking a 2027 internship**
 
-I’m interested in governance, risk and compliance (GRC), technology risk and game security. I like working through questions that affect players directly. How can a team tell if a game download has changed? Which controls should it put in place first?
+UTSA cybersecurity student seeking a 2027 internship in GRC, technology risk or information security. Particularly interested in cybersecurity within the video game industry.
 
 [LinkedIn](https://www.linkedin.com/in/jacob-borton-9930b4431/) · [Read my one-page risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair/blob/main/docs/one-page-summary.md) · [Play SOC Shift](https://notrob-gif.github.io/soc-shift/)
 
