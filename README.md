@@ -2,7 +2,7 @@
 
 **Cybersecurity BBA student at UTSA · USAA Ascent Scholar · Seeking a 2027 internship**
 
-UTSA cybersecurity student seeking a 2027 internship in GRC, technology risk, or information security, ideally in the video game industry.
+I'm particularly interested in pursuing a cybersecurity career in the video game industry, helping studios and publishers protect players, secure software distribution, and manage technology risks. My interests also include reverse engineering, game modification, and incident response.
 
 [LinkedIn](https://www.linkedin.com/in/jacob-borton-9930b4431/) · [Read my one-page risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair/blob/main/docs/one-page-summary.md) · [Play SOC Shift](https://notrob-gif.github.io/soc-shift/)
 
