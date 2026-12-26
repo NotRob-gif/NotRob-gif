@@ -1,6 +1,10 @@
-# Hi, I'm NotRob-gif
+# Game Security & Technology Risk
 
-**Cybersecurity BBA student at UTSA · USAA Ascent Scholar · Seeking a 2027 internship**
+**UTSA Cybersecurity Student · USAA Ascent Scholar · Seeking a 2027 Internship**
+
+Governance, Risk & Compliance | Reverse Engineering | Game Security
+
+---
 
 I'm working toward a career in governance, risk, and compliance (GRC). I'd especially like to work in security or GRC at a video game company.
 
