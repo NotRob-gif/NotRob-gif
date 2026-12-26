@@ -8,7 +8,14 @@ I'm particularly interested in pursuing a cybersecurity career in the video game
 
 ## Open-source contributions to NVForever
 
-I reproduce gameplay bugs, trace them through the engine with AI assistance and test local fixes. Two reports led to work by NVForever contributors.
+The NVForever maintainer assigned me [issue #10087](https://github.com/LootJunkieAzza/NVForever/issues/10087). I tested the fixes in game and used OpenAI Codex to implement the Rust changes and regression tests.
+
+- **[Radio playback #10096](https://github.com/LootJunkieAzza/NVForever/pull/10096)** uses the MP3 decoder’s reported duration when available so the game can start a track without decoding the entire file first.
+- **[World Map input #10097](https://github.com/LootJunkieAzza/NVForever/pull/10097)** keeps the A button used to confirm fast travel from also triggering a scripted action, such as entering a nearby vehicle.
+
+Both pull requests are **awaiting maintainer review**. All Linux and Windows checks passed on my fork, including the regression tests for [radio playback](https://github.com/NotRob-gif/NVForever/actions/runs/51978921256) and [map input](https://github.com/NotRob-gif/NVForever/actions/runs/51978722839).
+
+**Earlier bug reports**
 
 | My investigation | What happened upstream |
 | --- | --- |
