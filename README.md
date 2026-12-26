@@ -6,6 +6,15 @@ I'm particularly interested in pursuing a cybersecurity career in the video game
 
 [LinkedIn](https://www.linkedin.com/in/jacob-borton-9930b4431/) · [Read my one-page risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair/blob/main/docs/one-page-summary.md) · [Play SOC Shift](https://notrob-gif.github.io/soc-shift/)
 
+## Open-source contributions to NVForever
+
+I reproduce gameplay bugs, trace them through the engine with AI assistance and test local fixes. Two reports led to work by NVForever contributors.
+
+| My investigation | What happened upstream |
+| --- | --- |
+| [Iron sights drifted during early fire · #9839](https://github.com/LootJunkieAzza/NVForever/issues/9839). I identified when the engine saved a half-raised weapon pose and tested a fix on Windows. | A contributor reproduced the timing error. The project merged [drac38's fix in #9859](https://github.com/LootJunkieAzza/NVForever/pull/9859). |
+| [Weapon animations failed to load · #9842](https://github.com/LootJunkieAzza/NVForever/issues/9842). I traced the problem to exact filename matching and tested a workaround across 238 files. | [flAMeDev96's pull request #10028](https://github.com/LootJunkieAzza/NVForever/pull/10028) addresses how the engine matches replacement animations. |
+
 ## Cybersecurity and risk management
 
 | Project | What to look for |
@@ -16,9 +25,11 @@ I'm particularly interested in pursuing a cybersecurity career in the video game
 
 ## Game security and reverse engineering
 
-- [PS2 patches](https://github.com/NotRob-gif/ps2-patches): Ghidra and AI-assisted reverse engineering for frame rate, widescreen and controller changes.
-- [Fallout split-screen driving](https://github.com/NotRob-gif/fnv-split-screen-cars): Scripts and notes on getting two players into the same vehicle.
-- [NVForever fixes](https://github.com/NotRob-gif/nvforever-fixes): Troubleshooting hit detection and radio stutter in modded Fallout: New Vegas.
+- **[Manhunt 2 on PS2](https://github.com/NotRob-gif/ps2-patches/tree/main/manhunt-2)** · I mapped 269 Wii inputs across 99 sequences to the right stick and rebuilt the episode score screen. The motion system uses about 730 MIPS instructions to handle timing and draw prompts. [All PCSX2 patches](https://github.com/NotRob-gif/ps2-patches)
+- **[Fallout split-screen driving](https://github.com/NotRob-gif/fnv-split-screen-cars)** · Both players can drive the same vehicle. I tested driver handoff, fast travel and dashboard rendering. In simulation, average host script time fell from 0.65 to 0.11 ms per frame. [Performance measurements](https://github.com/NotRob-gif/nvforever-fixes/blob/main/Performance.md)
+- **[NVForever fixes](https://github.com/NotRob-gif/nvforever-fixes)** · Troubleshot split-screen startup, camera controls, hit detection and model paths. I also reduced the Ghoul Tyrant model from 40 shapes to 6 while keeping all 13,710 triangles.
+
+I use Ghidra, PCSX2 and Dolphin with assistance from Claude and OpenAI Codex. My project notes distinguish playtests from simulated measurements.
 
 ## Research and software development
 
