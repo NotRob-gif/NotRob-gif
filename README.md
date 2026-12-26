@@ -20,7 +20,7 @@ Both pull requests are **awaiting maintainer review**. All Linux and Windows che
 | My investigation | What happened upstream |
 | --- | --- |
 | [Iron sights drifted during early fire · #9839](https://github.com/LootJunkieAzza/NVForever/issues/9839). I identified when the engine saved a half-raised weapon pose and tested a fix on Windows. | A contributor reproduced the timing error. The project merged [drac38's fix in #9859](https://github.com/LootJunkieAzza/NVForever/pull/9859). |
-| [Weapon animations failed to load · #9842](https://github.com/LootJunkieAzza/NVForever/issues/9842). I traced the problem to exact filename matching and tested a workaround across 238 files. | [flAMeDev96's pull request #10028](https://github.com/LootJunkieAzza/NVForever/pull/10028) addresses how the engine matches replacement animations. |
+| [Weapon animations failed to load · #9842](https://github.com/LootJunkieAzza/NVForever/issues/9842). I traced the problem to exact filename matching and tested a workaround across 238 files. | The project merged [flAMeDev96's fix in #10028](https://github.com/LootJunkieAzza/NVForever/pull/10028) and closed the issue. |
 
 ## Cybersecurity and risk management
 
