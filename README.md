@@ -1,6 +1,10 @@
+# Hi, I'm NotRob-gif
+
 **Cybersecurity BBA student at UTSA · USAA Ascent Scholar · Seeking a 2027 internship**
 
-I'm particularly interested in pursuing a cybersecurity career in the video game industry, helping studios and publishers protect players, secure software distribution, and manage technology risks. My interests also include reverse engineering, game modification, and incident response.
+I'm working toward a career in governance, risk, and compliance (GRC). I'd especially like to work in security or GRC at a video game company.
+
+I've been taking games apart on my own time, from patching PS2 games to getting two-player driving working in Fallout: New Vegas split screen.
 
 [Read my one-page risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair/blob/main/docs/one-page-summary.md) · [Play SOC Shift](https://notrob-gif.github.io/soc-shift/)
 
