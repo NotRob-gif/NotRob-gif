@@ -12,9 +12,17 @@ I've been taking games apart on my own time, from patching PS2 games to getting 
 
 [Read my one-page risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair/blob/main/docs/one-page-summary.md) · [Play SOC Shift](https://notrob-gif.github.io/soc-shift/)
 
+## Cybersecurity and risk management
+
+| Project | What to look for |
+| --- | --- |
+| [Vimm’s Lair risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair) | An independent case study using public reporting. I worked with Claude to rate 14 risks, plan 22 fixes and compare rules with machine learning on simulated data. |
+| [Vimm Check](https://github.com/NotRob-gif/vimm-check) | A PowerShell tool developed with Claude to look for known indicators on Windows. Tests used recreated traces. A clean result cannot rule out infection. |
+| [SOC Shift](https://github.com/NotRob-gif/soc-shift) | A browser RPG about investigating campus phishing. I designed the scenario and learning goals. Codex implemented the game. [Try the investigation](https://notrob-gif.github.io/soc-shift/). |
+
 ## Open-source contributions to NVForever
 
-The NVForever maintainer assigned me [issue #10087](https://github.com/LootJunkieAzza/NVForever/issues/10087). I tested the fixes in game and used OpenAI Codex to implement the Rust changes and regression tests.
+The NVForever maintainer assigned me [issue #10087](https://github.com/LootJunkieAzza/NVForever/issues/10087). I tested radio playback and fast travel in game before the latest revisions, and used OpenAI Codex to implement the Rust changes and regression tests.
 
 - **[Radio playback #10096](https://github.com/LootJunkieAzza/NVForever/pull/10096)** uses the MP3 decoder’s reported duration when available so the game can start a track without decoding the entire file first.
 - **[World Map input #10097](https://github.com/LootJunkieAzza/NVForever/pull/10097)** keeps the A button used to confirm fast travel from also triggering a scripted action, such as entering a nearby vehicle.
@@ -27,14 +35,6 @@ Both pull requests are **awaiting maintainer review**. All Linux and Windows che
 | --- | --- |
 | [Iron sights drifted during early fire · #9839](https://github.com/LootJunkieAzza/NVForever/issues/9839). I identified when the engine saved a half-raised weapon pose and tested a fix on Windows. | A contributor reproduced the timing error. The project merged [drac38's fix in #9859](https://github.com/LootJunkieAzza/NVForever/pull/9859). |
 | [Weapon animations failed to load · #9842](https://github.com/LootJunkieAzza/NVForever/issues/9842). I traced the problem to exact filename matching and tested a workaround across 238 files. | The project merged [flAMeDev96's fix in #10028](https://github.com/LootJunkieAzza/NVForever/pull/10028) and closed the issue. |
-
-## Cybersecurity and risk management
-
-| Project | What to look for |
-| --- | --- |
-| [Vimm’s Lair risk assessment](https://github.com/NotRob-gif/ai-cyber-risk-vimms-lair) | An independent case study using public reporting. I worked with Claude to rate 14 risks, plan 22 fixes and compare rules with machine learning on simulated data. |
-| [Vimm Check](https://github.com/NotRob-gif/vimm-check) | A PowerShell tool developed with Claude to look for known indicators on Windows. Tests used recreated traces. A clean result cannot rule out infection. |
-| [SOC Shift](https://github.com/NotRob-gif/soc-shift) | A browser RPG about investigating campus phishing. I designed the scenario and learning goals. Codex implemented the game. [Try the investigation](https://notrob-gif.github.io/soc-shift/). |
 
 ## Game security and reverse engineering
 
